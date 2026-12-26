@@ -1,31 +1,15 @@
-```text
-  _____ _____   _    ____
- |_   _| ____| / \  / ___|
-   | | |  _|  / _ \ \___ \
-   | | | |___ / ___ \ ___) |
-   |_| |_____/_/   \_\____/
+# Hi, I'm Tejas 👋
 
-  learning options. building small tools. shipping code.
-```
+I'm learning about **options pricing and trading**, and building small tools to understand it.
 
-```bash
-$ whoami
-tejas  // options & trading (learning)
+## 🔭 Currently
+- Learning options Greeks and volatility models
+- Building small Python tools for pricing and analysis
 
-$ cat currently.txt
-> learning options Greeks and volatility models
-> building small python tools for pricing and analysis
+## 🛠 Skills
+- **Languages:** Python, JavaScript (HTML/CSS)
+- **Areas:** Black-Scholes pricing, Greeks, options basics
+- **Tools:** Git, GitHub
 
-$ ls skills/
-python/   javascript/   html-css/   git/   black-scholes/   greeks/
-
-$ ls projects/
-bs-pricer/   Python Black-Scholes pricer: delta, gamma, vega. stdlib only, tested.
-
-$ git log --oneline -1
-v0.1  learning in public
-```
-
----
-
-<sub>`// more soon` · built with curiosity and a lot of `print()` statements</sub>
+## 📌 Projects
+- **[bs-pricer](https://github.com/tejasrandhe-0x/bs-pricer)**: a Python Black-Scholes pricer for European options, with delta, gamma and vega. Standard library only, with tests.
